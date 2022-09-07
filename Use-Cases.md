@@ -1,1 +1,11 @@
-> Example
+- quick follow-ups
+    - turn the light on → not so bright
+- moods
+    - I’m gonna wind down/get ready for bed/watch tv → set lights warmer/dimmer/off
+        - use cameras to determine which lights are more mellow
+    - I need to get work done → brighter, desk lamp?, cooler light? speaker?
+- vague
+    - turn this on → use cameras to determine what they mean
+    - turn on the lamp → this is a lamp in the room you’re in → turn it on
+- setupless
+    - uses cameras to detect which lights are being flicked, internal automatic naming
